@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29",
+  "upstream_revision": "ddb27c59ad76d37721c9d902d83bad75c6f6ce16",
+  "niri": "niri 26.04 (8ed0da4)",
+  "fcitx5": "5.1.24",
+  "wine": "11.23",
+  "method": "Owned Xvfb + nested Niri with independent D-Bus and Fcitx5. XTest enters the Niri Winit keyboard path, not Wayland virtual-keyboard bypass. Only blank owned fixtures receive test text.",
+  "policy_unit_tests": 10,
+  "gui_and_x11": {
+    "recovery_focus_restored": true,
+    "gtk3_x11_text": "한글 abc한글 ",
+    "compositor_hotkey_reached_daemon": true,
+    "native_toggle_source": "ko",
+    "gtk4_text": "한글 abc",
+    "per_app_memory": true,
+    "rapid_focus_latest_intent": true,
+    "ok": true
+  },
+  "qt_electron_terminal": {
+    "qt6_wayland": "한글 abc",
+    "electron43_wayland": "한글 abc",
+    "alacritty_wayland": [
+      "한글",
+      "abc"
+    ],
+    "ok": true
+  },
+  "wine_notepad": {
+    "global_key_reached_daemon": true,
+    "text": "한글 abc한글 ",
+    "ok": true
+  },
+  "installation": "local install, startup readiness, update and rollback/reinstall verified",
+  "limits": [
+    "No live KakaoTalk conversation was modified or sent. Wine validation uses a new isolated prefix.",
+    "Physical keyboard behavior on the DRM backend and long-running intermittent failures still require normal use observation.",
+    "Earlier Wayland virtual-only failures are not physical keyboard compatibility evidence. No forced X11 profiles or global toolkit overrides were applied."
+  ]
+}

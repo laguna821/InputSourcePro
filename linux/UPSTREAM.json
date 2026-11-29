@@ -1,0 +1,18 @@
+{
+  "project": "Input Source Pro",
+  "repository": "https://github.com/runjuu/InputSourcePro",
+  "revision": "ddb27c59ad76d37721c9d902d83bad75c6f6ce16",
+  "license": "GPL-3.0",
+  "adapted_concepts": [
+    "SourceReconciliationCore: serial actions, actual-state readback, stale-selection suppression",
+    "ApplicationVM: active application observation and cancellable focus followups",
+    "InputSourceSwitcher: bounded selection and temporary input window recovery",
+    "AppRule: application-specific initial language and remembered input source"
+  ],
+  "linux_adapters": {
+    "NSWorkspace/AX": "Niri IPC EventStream",
+    "TIS input source selection": "Fcitx5 D-Bus controller",
+    "SwiftUI indicator/preferences": "Ayatana StatusNotifierItem and GTK3 preferences",
+    "temporary NSTextView": "bounded temporary GTK entry and guarded Niri focus restoration"
+  }
+}
